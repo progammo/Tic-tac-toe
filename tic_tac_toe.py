@@ -1,5 +1,5 @@
 import random
-
+#for the github
 row_1 = ["","",""]
 row_2 = ["","",""]
 row_3 = ["","",""]
