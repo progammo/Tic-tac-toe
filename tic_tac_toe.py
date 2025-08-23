@@ -34,9 +34,9 @@ def comp_selection(xoro):
 
 def show():
     print(f"{row_1[0]}  |  {row_1[1]}  |  {row_1[2]}")
-    print("----------")
+    print("------------")
     print(f"{row_2[0]}  |  {row_2[1]}  |  {row_2[2]}")
-    print("----------")
+    print("------------")
     print(f"{row_3[0]}  |  {row_3[1]}  |  {row_3[2]}")
 
 def selection(xoro):
