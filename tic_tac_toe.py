@@ -7,7 +7,6 @@ merged = [row_1,row_2,row_3]
 
 def comp_selection(xoro):
     chosen_list = random.choice(merged)
-
     i = True
     while i == True:
         index = random.randrange(len(chosen_list))  
@@ -17,6 +16,8 @@ def comp_selection(xoro):
             elif xoro == "O":
                 chosen_list[index] = "X"
             i = False 
+        elif chosen_list[index] in ("X","O") :
+            continue
     
     show()
 
@@ -113,9 +114,12 @@ for i in range(20):
     selection(xoro)
     if winning():
         break
-    elif winning() == False:
-        print("Nobody won its a draw")
-        break
+    else:
+        continue
+
+if winning() == False:
+    print("Its a draw")
+
 print("Ended") 
 
 
