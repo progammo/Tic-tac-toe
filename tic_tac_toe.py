@@ -6,7 +6,15 @@ row_3 = ["","",""]
 merged = [row_1,row_2,row_3]
 
 def comp_selection(xoro):
-    chosen_list = random.choice(merged)
+    while True:
+        chosen_list = random.choice(merged)
+        if "" not in chosen_list:
+            if "" not in row_1 and "" not in row_2 and "" not in row_3:
+                break
+            continue
+        else:
+            break
+
     i = True
     while i == True:
         index = random.randrange(len(chosen_list))  
@@ -110,9 +118,11 @@ def winning():
 print("Lets play tic tac toe")
 xoro = input("Do you want to be X or O: ")
 
-for i in range(20):
+while True:
     selection(xoro)
     if winning():
+        break
+    elif "" not in row_1 and "" not in row_2 and "" not in row_3:
         break
     else:
         continue
