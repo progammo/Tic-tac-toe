@@ -1,5 +1,4 @@
 import random
-#for the github
 row_1 = ["","",""]
 row_2 = ["","",""]
 row_3 = ["","",""]
@@ -98,6 +97,8 @@ for i in range(9):
     selection(xoro)
     if winning():
         break
+    elif winning() == False:
+        print("Nobody won its a draw")
 print("Ended") 
 
 
