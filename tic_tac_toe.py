@@ -30,8 +30,16 @@ def show():
 
 def selection(xoro):
     if xoro == "X":
-        column = int(input("Select the column (1-3): "))
-        row = int(input("Select the row (1-3): "))
+        while True:
+            try:
+                column = int(input("Select the column (1-3): "))
+                row = int(input("Select the row (1-3): "))
+                if column < 4 and row < 4:
+                    break
+                else:
+                    print("Not a valid option")
+            except:
+                print("Not a valid option")
 
         if row == 1:
             row_1[column - 1] = "X"
@@ -46,8 +54,16 @@ def selection(xoro):
         print("\n")
 
     elif xoro == "O":
-        column = int(input("Select the column (1-3): "))
-        row = int(input("Select the row (1-3): "))
+        while True:
+            try:
+                column = int(input("Select the column (1-3): "))
+                row = int(input("Select the row (1-3): "))
+                if column < 4 and row < 4:
+                    break
+                else:
+                    print("Not a valid option")
+            except:
+                print("Not a valid option")
 
         if row == 1:
             row_1[column - 1] = "O"
@@ -93,12 +109,13 @@ def winning():
 print("Lets play tic tac toe")
 xoro = input("Do you want to be X or O: ")
 
-for i in range(9):
+for i in range(20):
     selection(xoro)
     if winning():
         break
     elif winning() == False:
         print("Nobody won its a draw")
+        break
 print("Ended") 
 
 
